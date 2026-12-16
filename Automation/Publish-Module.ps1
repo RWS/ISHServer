@@ -30,13 +30,13 @@ switch ($PSCmdlet.ParameterSetName)
     'Public' {
         $publishDebug=$false
         $repository="PSGallery"
-        $moduleNamesToPublish+="ISHServer.15.3"
+        $moduleNamesToPublish+="ISHServer.15.4"
         break;
     }
     'Public+Internal' {
         $publishDebug=$true
         $repository=$DevRepository
-        $moduleNamesToPublish+="ISHServer.15.3"
+        $moduleNamesToPublish+="ISHServer.15.4"
         break
     }
 }
@@ -77,6 +77,10 @@ foreach($moduleName in $moduleNamesToPublish)
                     break
                 }
                 'ISHServer.15.3' {
+                    $startYear="2026"
+                    break
+                }
+                'ISHServer.15.4' {
                     $startYear="2026"
                     break
                 }
@@ -249,6 +253,11 @@ foreach($moduleName in $moduleNamesToPublish)
             'ISHServer.15.3' {
                 $hash.Description="Prerequisite automation module for Tridion Docs 15.3.* (Knowledge Center Content Manager, LiveContent Architect, Trisoft InfoShare)"
                 $hash.Guid="355c5d2b-cba4-4957-ba3f-468bf7abbebf"
+                break
+            }
+            'ISHServer.15.4' {
+                $hash.Description="Prerequisite automation module for Tridion Docs 15.4.* (Knowledge Center Content Manager, LiveContent Architect, Trisoft InfoShare)"
+                $hash.Guid="1E9C6FF7-A90D-48E0-8AC4-1A6FD99865F4"
                 break
             }
         }
