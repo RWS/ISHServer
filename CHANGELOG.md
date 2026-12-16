@@ -1,3 +1,9 @@
+**1.14**
+
+Issues:
+- New ISHServer.15.4
+- Install Visual C++ v14 Redistributable (ISHServer.15.4 only)
+
 **1.13**
 
 Issues:
